@@ -30,5 +30,5 @@ A secure login system built by Faith Mbuya to demonstrate secure coding, passwor
 - How to document login issues and root causes
 
 ## Author
-Faith Mbuya — ICT Professional
+Faith Mbuya — Computer Science Professional
 LinkedIn: linkedin.com/in/faith-mbuya | GitHub: github.com/mbuyafaith
